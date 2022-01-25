@@ -1,4 +1,4 @@
-# Ex)
+# Example
 
 ```swift
 [prefix] #이슈번호 - 이슈 내용
