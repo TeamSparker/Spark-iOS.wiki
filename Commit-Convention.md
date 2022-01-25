@@ -1,3 +1,5 @@
+# Ex)
+
 ```swift
 [prefix] #이슈번호 - 이슈 내용
 ex)
@@ -5,6 +7,7 @@ ex)
 [Design] #1 - 레이아웃 구현
 ```
 
+# Convention
 ```bash
 [Feat] : 새로운 기능 구현
 [Design] : just 화면. 레이아웃 조정
