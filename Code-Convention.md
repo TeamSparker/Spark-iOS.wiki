@@ -109,12 +109,6 @@ setDelegate() : delegate, datasource 모음
 setAddTarget() : addtarget 모음
 ```
 
-# **➡️ 파일명(약어사용)**
-
-- ViewController → `VC`
-- TableViewCell → `TVC`
-- CollectionViewCell → `CVC`
-
 # **➡️ 코드 레이아웃**
 
 ### **들여쓰기 및 띄어쓰기**
@@ -200,19 +194,16 @@ setAddTarget() : addtarget 모음
 
 ## **📌 빈 줄**
 
-- 빈 줄에는 공백이 포함되지 않도록 합니다.
 - 모든 파일은 빈 줄로 끝나도록 합니다.
-- MARK 구문 위와 아래에는 공백이 필요합니다.
+- MARK 구문 위에는 공백이 필요합니다.
     
     ```swift
-    // MARK: Layout
-    
+    // MARK: Layout    
     override func layoutSubviews() {
       // doSomething()
     }
     
     // MARK: Actions
-    
     override func menuButtonDidTap() {
       // doSomething()
     }
@@ -423,4 +414,4 @@ final class MyViewController: UIViewController, UITableViewDataSource, UITableVi
 - `self` 는 최대한 사용을 지양
 - `viewDidLoad()` 에서는 함수호출만
 - delegate 지정, UI관련 설정 등등 모두 함수와 역할에 따라서 extension 으로 빼기
-- 필요없는 주석들 제거### 
+- 필요없는 주석들 제거
